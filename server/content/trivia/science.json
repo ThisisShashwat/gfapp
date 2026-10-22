@@ -12,7 +12,7 @@
     { "id": "tv-science-009", "q": "A light year is a unit of what?", "options": ["Time", "Distance", "Brightness", "Speed"], "answer": 1, "difficulty": 1 },
     { "id": "tv-science-010", "q": "Which vitamin does your skin make when exposed to sunlight?", "options": ["Vitamin C", "Vitamin A", "Vitamin D", "Vitamin K"], "answer": 2, "difficulty": 1 },
     { "id": "tv-science-011", "q": "Which Indian won the Physics Nobel for work on the scattering of light?", "options": ["C. V. Raman", "Homi Bhabha", "S. N. Bose", "J. C. Bose"], "answer": 0, "difficulty": 1 },
-    { "id": "tv-science-012", "q": "What is the hardest natural substance?", "options": ["Quartz", "Graphite", "Topaz", "Diamond"], "answer": 3, "difficulty": 1 },
+    { "id": "tv-science-012", "q": "Which of these is the hardest natural substance?", "options": ["Quartz", "Graphite", "Topaz", "Diamond"], "answer": 3, "difficulty": 1 },
     { "id": "tv-science-013", "q": "Which colour of visible light has the longest wavelength?", "options": ["Violet", "Red", "Green", "Blue"], "answer": 1, "difficulty": 1 },
     { "id": "tv-science-014", "q": "What was India's first mission to Mars popularly called?", "options": ["Chandrayaan", "Gaganyaan", "Mangalyaan", "Aryabhata"], "answer": 2, "difficulty": 1 },
     { "id": "tv-science-015", "q": "A lack of which vitamin causes scurvy?", "options": ["Vitamin C", "Vitamin B12", "Vitamin D", "Vitamin A"], "answer": 0, "difficulty": 1 },
@@ -30,7 +30,7 @@
     { "id": "tv-science-026", "q": "Which is the hottest planet in our solar system?", "options": ["Mercury", "Mars", "Venus", "Jupiter"], "answer": 2, "difficulty": 2 },
     { "id": "tv-science-027", "q": "Absolute zero is roughly what temperature in Celsius?", "options": ["-100 °C", "-373.15 °C", "-459.67 °C", "-273.15 °C"], "answer": 3, "difficulty": 2 },
     { "id": "tv-science-028", "q": "Which organ produces bile?", "options": ["Gallbladder", "Liver", "Pancreas", "Stomach"], "answer": 1, "difficulty": 2 },
-    { "id": "tv-science-029", "q": "Pressure times volume stays constant at a fixed temperature. Whose law is that?", "options": ["Boyle's law", "Charles's law", "Gay-Lussac's law", "Avogadro's law"], "answer": 0, "difficulty": 2 },
+    { "id": "tv-science-029", "q": "For a fixed amount of gas at constant temperature, pressure times volume stays constant. Whose law is that?", "options": ["Boyle's law", "Charles's law", "Gay-Lussac's law", "Avogadro's law"], "answer": 0, "difficulty": 2 },
     { "id": "tv-science-030", "q": "Which of these radiations penetrates matter the most?", "options": ["Alpha particles", "Beta particles", "Gamma rays", "Cathode rays"], "answer": 2, "difficulty": 2 },
     { "id": "tv-science-031", "q": "Who formulated the uncertainty principle?", "options": ["Niels Bohr", "Erwin Schrödinger", "Paul Dirac", "Werner Heisenberg"], "answer": 3, "difficulty": 2 },
     { "id": "tv-science-032", "q": "Who discovered penicillin?", "options": ["Alexander Fleming", "Louis Pasteur", "Edward Jenner", "Joseph Lister"], "answer": 0, "difficulty": 2 },
@@ -46,7 +46,7 @@
     { "id": "tv-science-041", "q": "Which quantum number decides the shape of an orbital?", "options": ["Azimuthal", "Principal", "Magnetic", "Spin"], "answer": 0, "difficulty": 3 },
     { "id": "tv-science-042", "q": "Which element makes up the largest share of Earth's crust by mass?", "options": ["Silicon", "Aluminium", "Oxygen", "Iron"], "answer": 2, "difficulty": 3 },
     { "id": "tv-science-043", "q": "The Chandrasekhar limit for a white dwarf is about how many solar masses?", "options": ["0.5", "3.2", "8", "1.4"], "answer": 3, "difficulty": 3 },
-    { "id": "tv-science-044", "q": "Which part of the human eye has no blood vessels?", "options": ["Cornea", "Retina", "Iris", "Choroid"], "answer": 0, "difficulty": 3 },
+    { "id": "tv-science-044", "q": "Which of these parts of the human eye has no blood vessels?", "options": ["Cornea", "Retina", "Iris", "Choroid"], "answer": 0, "difficulty": 3 },
     { "id": "tv-science-045", "q": "Where in the chloroplast do the light reactions of photosynthesis happen?", "options": ["Stroma", "Thylakoid membrane", "Outer membrane", "Intermembrane space"], "answer": 1, "difficulty": 3 }
   ]
 }
