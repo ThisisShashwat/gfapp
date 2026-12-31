@@ -2,7 +2,7 @@
   "category": "Cricket and Sports",
   "questions": [
     { "id": "tv-sports-001", "q": "Who captained India to the 1983 Cricket World Cup title?", "options": ["Kapil Dev", "Sunil Gavaskar", "Mohinder Amarnath", "Dilip Vengsarkar"], "answer": 0, "difficulty": 1 },
-    { "id": "tv-sports-002", "q": "Which team won the first ever Cricket World Cup in 1975?", "options": ["Australia", "West Indies", "England", "Pakistan"], "answer": 1, "difficulty": 1 },
+    { "id": "tv-sports-002", "q": "Which team won the first men's Cricket World Cup in 1975?", "options": ["Australia", "West Indies", "England", "Pakistan"], "answer": 1, "difficulty": 1 },
     { "id": "tv-sports-003", "q": "Who hit the winning six in the 2011 Cricket World Cup final?", "options": ["Yuvraj Singh", "Gautam Gambhir", "MS Dhoni", "Virat Kohli"], "answer": 2, "difficulty": 1 },
     { "id": "tv-sports-004", "q": "Who scored the first double century in men's ODI cricket?", "options": ["Virender Sehwag", "Rohit Sharma", "Saeed Anwar", "Sachin Tendulkar"], "answer": 3, "difficulty": 1 },
     { "id": "tv-sports-005", "q": "Neeraj Chopra won gold at the Tokyo Olympics in which event?", "options": ["Shot put", "Discus throw", "Long jump", "Javelin throw"], "answer": 3, "difficulty": 1 },

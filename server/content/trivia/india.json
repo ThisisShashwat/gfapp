@@ -30,7 +30,7 @@
     { "id": "tv-india-026", "q": "Who founded Bengaluru in 1537?", "options": ["Tipu Sultan", "Hyder Ali", "Kempegowda", "Krishnadevaraya"], "answer": 2, "difficulty": 2 },
     { "id": "tv-india-027", "q": "Which emperor embraced Buddhism after the Kalinga war?", "options": ["Chandragupta Maurya", "Harsha", "Kanishka", "Ashoka"], "answer": 3, "difficulty": 2 },
     { "id": "tv-india-028", "q": "India's national emblem is adapted from Ashoka's Lion Capital at which site?", "options": ["Sarnath", "Sanchi", "Bodh Gaya", "Vaishali"], "answer": 0, "difficulty": 2 },
-    { "id": "tv-india-029", "q": "In 2023, Chandrayaan-3 made India the first to land near which part of the Moon?", "options": ["North pole", "Far side", "South pole", "Equator"], "answer": 2, "difficulty": 2 },
+    { "id": "tv-india-029", "q": "In 2023, Chandrayaan-3 made India the first country to land near which part of the Moon?", "options": ["North pole", "Far side", "South pole", "Equator"], "answer": 2, "difficulty": 2 },
     { "id": "tv-india-030", "q": "Who captained India to its first Cricket World Cup win in 1983?", "options": ["Sunil Gavaskar", "Kapil Dev", "Ravi Shastri", "Mohinder Amarnath"], "answer": 1, "difficulty": 2 },
     { "id": "tv-india-031", "q": "What is the capital of Gujarat?", "options": ["Ahmedabad", "Surat", "Vadodara", "Gandhinagar"], "answer": 3, "difficulty": 2 },
     { "id": "tv-india-032", "q": "What is the capital of Arunachal Pradesh?", "options": ["Itanagar", "Aizawl", "Imphal", "Kohima"], "answer": 0, "difficulty": 2 },

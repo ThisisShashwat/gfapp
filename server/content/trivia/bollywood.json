@@ -26,7 +26,7 @@
     { "id": "tv-bollywood-022", "q": "Which 1931 film was India's first sound film, its first talkie?", "options": ["Raja Harishchandra", "Devdas", "Achhut Kanya", "Alam Ara"], "answer": 3, "difficulty": 2 },
     { "id": "tv-bollywood-023", "q": "Which legendary actor was Kishore Kumar's elder brother?", "options": ["Ashok Kumar", "Raj Kapoor", "Dev Anand", "Guru Dutt"], "answer": 0, "difficulty": 2 },
     { "id": "tv-bollywood-024", "q": "Vishal Bhardwaj's Haider adapts which Shakespeare play?", "options": ["Macbeth", "Hamlet", "Othello", "King Lear"], "answer": 1, "difficulty": 2 },
-    { "id": "tv-bollywood-025", "q": "Player B Singh (2019) is a remake of which Telugu film?", "options": ["Geetha Govindam", "Pokiri", "Arjun Reddy", "Magadheera"], "answer": 2, "difficulty": 2 },
+    { "id": "tv-bollywood-025", "q": "Kabir Singh (2019) is a remake of which Telugu film?", "options": ["Geetha Govindam", "Pokiri", "Arjun Reddy", "Magadheera"], "answer": 2, "difficulty": 2 },
     { "id": "tv-bollywood-026", "q": "In Andhadhun, Ayushmann's pianist pretends to be what?", "options": ["Deaf", "Mute", "Paralysed", "Blind"], "answer": 3, "difficulty": 2 },
     { "id": "tv-bollywood-027", "q": "Kahaani's search through Kolkata unfolds during which festival?", "options": ["Durga Puja", "Diwali", "Holi", "Ganesh Chaturthi"], "answer": 0, "difficulty": 2 },
     { "id": "tv-bollywood-028", "q": "In Queen, Rani's solo honeymoon goes from Paris to which city?", "options": ["Rome", "Amsterdam", "Barcelona", "Prague"], "answer": 1, "difficulty": 2 },
@@ -46,7 +46,7 @@
     { "id": "tv-bollywood-041", "q": "Who directed Mughal-e-Azam (1960)?", "options": ["Mehboob Khan", "Bimal Roy", "K. Asif", "Guru Dutt"], "answer": 2, "difficulty": 3 },
     { "id": "tv-bollywood-042", "q": "The song 'Lag Jaa Gale' is from which 1964 film?", "options": ["Mera Saaya", "Anpadh", "Gumnaam", "Woh Kaun Thi?"], "answer": 3, "difficulty": 3 },
     { "id": "tv-bollywood-043", "q": "Who made her debut opposite Rishi Kapoor in Bobby (1973)?", "options": ["Dimple Kapadia", "Neetu Singh", "Zeenat Aman", "Hema Malini"], "answer": 0, "difficulty": 3 },
-    { "id": "tv-bollywood-044", "q": "What was Shah Rukh Khan's first released film?", "options": ["Baazigar", "Deewana", "Chamatkar", "Raju Ban Gaya Gentleman"], "answer": 1, "difficulty": 3 },
+    { "id": "tv-bollywood-044", "q": "Which film marked Shah Rukh Khan's Bollywood debut?", "options": ["Baazigar", "Deewana", "Chamatkar", "Raju Ban Gaya Gentleman"], "answer": 1, "difficulty": 3 },
     { "id": "tv-bollywood-045", "q": "Meena Kumari's classic Pakeezah released in which decade?", "options": ["1950s", "1960s", "1970s", "1980s"], "answer": 2, "difficulty": 3 }
   ]
 }
