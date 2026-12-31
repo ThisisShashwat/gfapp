@@ -7,6 +7,8 @@
 // Scoring per set: the guesser catches the lie +3, otherwise the author fooled them +3. A guesser
 // who runs out of time counts as fooled. A player who did not submit in time has their set skipped,
 // no points either way.
+// During guess and reveal both players see the same shuffled layout, so "the middle one" means the
+// same card on both phones while they talk on the call.
 // Hidden: the opponent's statements during write; the lie and the original order from the guesser;
 // the guess from the author until the reveal (it only exists from the reveal on).
 
@@ -148,27 +150,27 @@ const TIMEOUTS = {
 
 // Views
 
+// The set being guessed, in the shuffled order both players see.
+function shownSet(state) {
+  const set = state.sets[state.author];
+  const order = currentOrder(state);
+  return { statements: order.map((i) => set.statements[i]), lie: order.indexOf(set.lie) };
+}
+
 function guessView(state, seat) {
   const { author } = state;
-  const set = state.sets[author];
-  if (seat === author) return { author, role: 'author', statements: [...set.statements], lie: set.lie };
-  return { author, role: 'guesser', statements: currentOrder(state).map((i) => set.statements[i]) };
+  const { statements, lie } = shownSet(state);
+  if (seat === author) return { author, role: 'author', statements, lie };
+  return { author, role: 'guesser', statements };
 }
 
 function revealView(state, seat) {
   const { author, guess } = state;
-  const set = state.sets[author];
-  const order = currentOrder(state);
   const { caught, timedOut } = state.log.at(-1);
   const delta = { a: 0, b: 0 };
   delta[caught ? otherSeat(author) : author] = POINTS;
-  const common = { author, caught, timedOut, delta, ready: { ...state.ready } };
-  if (seat === author) {
-    const picked = guess === null ? null : order[guess];
-    return { ...common, role: 'author', statements: [...set.statements], lie: set.lie, picked };
-  }
-  const statements = order.map((i) => set.statements[i]);
-  return { ...common, role: 'guesser', statements, lie: order.indexOf(set.lie), picked: guess };
+  const role = seat === author ? 'author' : 'guesser';
+  return { author, role, ...shownSet(state), picked: guess, caught, timedOut, delta, ready: { ...state.ready } };
 }
 
 function tally(log) {

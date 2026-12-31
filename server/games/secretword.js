@@ -54,11 +54,6 @@ function cleanWords(list) {
   return [...new Set(lower.filter((w) => WORD.test(w)))];
 }
 
-function freshFirst(list, used) {
-  const fresh = list.filter((w) => !used.has(w));
-  return fresh.length > 0 ? fresh : list;
-}
-
 function normalize(word) {
   return typeof word === 'string' && word.length <= 32 ? word.trim().toLowerCase() : null;
 }
@@ -85,14 +80,17 @@ function takenWords(state) {
   return [...past, ...current];
 }
 
+// Random pick: unused this season first, then anything not already in play, then anything.
 function draw(state, kind) {
   const preferred = kind === 'spicy' && state.pool.spicy.length > 0 ? state.pool.spicy : state.pool.answers;
   const pool = preferred.length > 0 ? preferred : FIVES;
   const taken = takenWords(state);
   const open = pool.filter((w) => !taken.includes(w));
+  const fresh = open.filter((w) => !state.avoid.includes(w));
+  const choices = [fresh, open, pool].find((list) => list.length > 0);
   const rng = makeRng(state.seed + state.draws);
   state.draws += 1;
-  return pick(open.length > 0 ? open : pool, rng);
+  return pick(choices, rng);
 }
 
 function lock(state, seat, word, source) {
@@ -319,9 +317,9 @@ export default {
   defaultRounds: 1,
 
   create({ names, content, used = [], rng, rounds = 1, now }) {
-    const usedSet = new Set(used);
     const answers = cleanWords(content?.answers);
     const spicy = cleanWords(content?.spicy);
+    const all = [...answers, ...spicy];
     return {
       phase: 'intro',
       round: 1,
@@ -330,8 +328,9 @@ export default {
       names: { a: names?.a ?? 'A', b: names?.b ?? 'B' },
       seed: Math.floor(rng() * 2 ** 32),
       draws: 0,
-      pool: { answers: freshFirst(answers, usedSet), spicy: freshFirst(spicy, usedSet) },
-      extras: [...answers, ...spicy].filter((w) => !DICTIONARY.has(w)),
+      pool: { answers, spicy },
+      avoid: Array.isArray(used) ? all.filter((w) => used.includes(w)) : [],
+      extras: all.filter((w) => !DICTIONARY.has(w)),
       ready: noOne(),
       secrets: { a: null, b: null },
       boards: { a: newBoard(), b: newBoard() },

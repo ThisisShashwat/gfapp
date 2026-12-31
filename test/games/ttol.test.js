@@ -353,22 +353,27 @@ function assertGuesserBlind(state, guesser) {
   }
 }
 
-test('reveal maps the lie and pick into each viewer order consistently', () => {
+test('guess and reveal show both players the same shuffled layout', () => {
   for (let seed = 1; seed <= 20; seed += 1) {
     const state = fresh({ rng: makeRng(seed), rounds: 1 });
     toWrite(state);
     act(state, 'a', setOf('A', seed % 3));
     act(state, 'b', setOf('B'));
+    const authorGuess = game.view(state, 'a', T0);
+    const guesserGuess = game.view(state, 'b', T0);
+    assert.deepEqual(authorGuess.statements, guesserGuess.statements);
+    assert.equal(authorGuess.statements[authorGuess.lie], state.sets.a.statements[state.sets.a.lie]);
+
     const pick = seed % 3;
     act(state, 'b', { type: 'guess', index: pick });
     const author = game.view(state, 'a', T0);
     const guesser = game.view(state, 'b', T0);
-    assert.equal(author.statements[author.lie], guesser.statements[guesser.lie]);
-    assert.equal(author.statements[author.picked], guesser.statements[guesser.picked]);
+    assert.deepEqual(author.statements, guesserGuess.statements);
+    assert.deepEqual({ ...author, role: 'guesser' }, guesser);
+    assert.equal(guesser.statements[guesser.lie], state.sets.a.statements[state.sets.a.lie]);
     assert.equal(guesser.picked, pick);
-    assert.equal(author.caught, guesser.picked === guesser.lie);
+    assert.equal(author.caught, pick === guesser.lie);
     assert.equal(author.role, 'author');
-    assert.equal(guesser.role, 'guesser');
   }
 });
 
