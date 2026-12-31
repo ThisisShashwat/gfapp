@@ -160,7 +160,7 @@ function renderLobby() {
     h('div', { class: 'shell' },
       topBar(false),
       h('section', { class: 'card hero' },
-        h('h1', {}, 'Seven nights. Two players. One crown.'),
+        h('h1', {}, 'Two players. Seven nights.'),
         h('p', {}, 'A phone-first, silent, dark-mode competitive game night built for two players on a late-night call.')),
       scoreCard,
       h('div', { class: 'row', style: 'justify-content:space-between' },
