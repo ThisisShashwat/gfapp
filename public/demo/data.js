@@ -1,4 +1,4 @@
-// Safe, public sample content for the offline browser demo.
+// Safe, public sample content for the offline .
 
 export const DEMO_NAMES = { a: 'Player A', b: 'Bot B' };
 

@@ -52,7 +52,7 @@ function topBar(inGame) {
     h('div', { class: 'topbar-actions' },
       inGame
         ? h('button', { class: 'btn ghost sm', type: 'button', onclick: renderLobby }, 'Lobby')
-        : h('span', { class: 'pill demo-pill' }, 'Browser Demo')));
+        : h('span', { class: 'pill demo-pill' }, '')));
 }
 
 function tauntBar() {
@@ -164,7 +164,7 @@ function renderLobby() {
         h('p', {}, 'A phone-first, silent, dark-mode competitive game night built for two players on a late-night call.')),
       scoreCard,
       h('div', { class: 'row', style: 'justify-content:space-between' },
-        h('span', { class: 'section-label' }, 'Playable in this demo'),
+        h('span', { class: 'section-label' }, 'Games'),
         resetBtn),
       h('div', { class: 'game-list' },
         playable.map((g) => h('div', { class: 'card game-item' },
