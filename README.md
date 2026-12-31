@@ -1,5 +1,8 @@
 # 1AM League
 
+
+![1AM League scoreboard](screenshot.png)
+
 A phone-first, silent, dark-mode two-player competitive game platform built for late-night calls. Seven nights of short game blocks, wagers, power-ups, a forfeit wheel, and a running season scoreboard.
 
 Live demo: https://thisisshashwat.github.io/gfapp/
